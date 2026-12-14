@@ -1,0 +1,11 @@
+baseURL = "https://ausgabenpilot.de/"
+locale = "de-DE"
+defaultContentLanguage = "de"
+title = "Ausgabenpilot"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Ausgabenpilot – behalte deine Ausgaben im Blick."
+
+[markup.goldmark.renderer]
+  unsafe = false
